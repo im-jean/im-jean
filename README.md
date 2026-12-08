@@ -24,5 +24,5 @@ Estudiante de desarrollo apasionado por el frontend, backend, desarrollo de vide
 ## 📬 Contacto & Enlaces
 
 * **Sitio Web:** [im-jean.github.io](https://im-jean.github.io)
-* * **Reproducto CLI:** [PyPlayer-CLI](https://github.com/im-jean/pyplayer-CLI)
+* **Pyplayer-CLI:** [PyPlayer-CLI](https://github.com/im-jean/pyplayer-CLI)
 * **GitHub:** [@im-jean](https://github.com/im-jean)
